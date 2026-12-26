@@ -183,3 +183,7 @@ body.paused #touch-controls { display: none !important; }
 #mode-screen .sel-actions { margin-top: 14px; }
 body.touch .pause-hint { display: none; }
 .pay-row { align-items: flex-end; }
+
+/* 英雄詳情 → 小吃介紹頁 */
+.hd-chips { flex-wrap: wrap; }
+#hd-food { background: var(--lantern); color: var(--ink); font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 12px; padding: 3px 11px; border-radius: 999px; text-decoration: none; }

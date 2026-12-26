@@ -102,10 +102,10 @@ const HERO_LORE = {
   chicken:  { tCn:'排隊三小時的傳說', tEn:'The Golden Legend', rCn:'範圍', aCn:['椒鹽衝擊波','金黃酥皮','雞排放題'] },
   scallion: { tCn:'鐵板上的老大哥', tEn:'The Layered Guardian', rCn:'坦克', aCn:['五香','油爆','麵皮裹'] },
   squid:    { tCn:'海風來的長手',     tEn:'The Tide-Reach',      rCn:'遠程', aCn:['觸手鞭','纏絲','潑墨'] },
-  tofu:     { tCn:'越臭越驕傲',         tEn:'The Glorious Reek',   rCn:'控場', aCn:['酥脈衝','脆殼盾','臭氣彈'] },
+  tofu:     { tCn:'越臭越驕傲',         tEn:'The Glorious Reek',   rCn:'控場', aCn:['酥脆衝','脆殼盾','臭氣彈'] },
   bubble:   { tCn:'台中來的甜風暴', tEn:'The Pearl Storm',     rCn:'輸出', aCn:['糖衝','冰擲','珍珠風暴'] },
   sausage:  { tCn:'衝鋒的糯米硬漢', tEn:'The Charging Wrap',   rCn:'衝鋒', aCn:['炭火','糯米陷阱','機車衝'] },
-  hawthorn: { tCn:'糖衣裡的利刃',     tEn:'The Sugar Blade',     rCn:'刺客', aCn:['糖晶碎','紅閃','糖葡蘆擊'] },
+  hawthorn: { tCn:'糖衣裡的利刃',     tEn:'The Sugar Blade',     rCn:'刺客', aCn:['糖晶碎','紅閃','糖葫蘆擊'] },
   oyster:   { tCn:'海口的暖心硬漢', tEn:'The Tide-Forged',     rCn:'鬥士', aCn:['蛋補','追蹤','滑溜區'] },
   ribs:     { tCn:'漢方的老師傅',     tEn:'The Herbal Mender',   rCn:'輔助', aCn:['藥煙','飛骨','補湯鍋'] },
 };

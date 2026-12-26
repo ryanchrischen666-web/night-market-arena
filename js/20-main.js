@@ -386,13 +386,7 @@ window.PlayerName = PlayerName;   // top-level const 不會自動掛上 window
   on('shop-btn',     () => { Sound.ui(); UI.openScreen('shop-screen');  UI.renderShop(); });
   on('tutorial-btn', () => { Sound.init(); Sound.resume(); Sound.ui(); Tutorial.start(); });
   on('pause-btn',    () => setPaused(true));
-  on('heroes-btn',   () => {
-    Sound.init(); Sound.resume(); Sound.ui();
-    document.getElementById('title-screen').classList.add('hidden');
-    document.getElementById('select-screen').classList.remove('hidden');
-    renderHeroCards('browse');
-    setSelectHeading('角色介紹 \u00b7 Heroes');
-  });
+  on('heroes-btn',   () => { location.href = 'heroes/'; });   // 小吃介紹頁
   on('mob-menu-btn', () => { Sound.ui(); document.getElementById('audio-controls').classList.toggle('open'); });
   on('select-home-btn', () => {
     if (window.NetMatch && NetMatch.active) NetMatch.leaveRoom();
@@ -428,4 +422,17 @@ requestAnimationFrame(loop);
 setupModeSelect();
 UI.renderTitleMeta();
 renderQuickBtn();
+
+// 從介紹頁帶 ?hero=tofu 進來：直接用那個角色選模式；還沒解鎖的就開詳情頁
+(function () {
+  const id = new URLSearchParams(location.search).get('hero');
+  if (!id || !Object.prototype.hasOwnProperty.call(HEROES, id)) return;
+  history.replaceState(null, '', location.pathname);   // 重新整理時回到標題
+  document.getElementById('title-screen').classList.add('hidden');
+  renderHeroCards('select');                            // 按「換英雄」或「返回」時才有卡片
+  if (!ownedHero(id)) { openHeroDetail(id); return; }
+  selectedHero = id;
+  goToModeScreen();
+  document.querySelector('#mode-screen .select-title').textContent = HEROES[id].cn + '出戰 \u00b7 Pick Your Odds';
+})();
 

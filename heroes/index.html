@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>角色介紹 · 夜市擂台 Night Market Arena</title>
+<meta name="description" content="認識夜市擂台的 9 位小吃英雄：是什麼食物、有什麼故事、怎麼變成技能。Meet the 9 night market snacks behind the heroes.">
+<meta property="og:title" content="夜市擂台的 9 種小吃 · The 9 snacks behind Night Market Arena">
+<meta property="og:description" content="臭豆腐為什麼會放臭氣彈？認識每位英雄背後的台灣小吃。Meet the real food behind every hero.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nightmarketarena.com/heroes/">
+<meta property="og:image" content="https://nightmarketarena.com/icons/icon-512.png">
+<meta name="theme-color" content="#140a22">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="heroes.css?v35">
+</head>
+<body>
+<header class="bar">
+  <a class="back" href="../">← <span class="cn">回遊戲</span><span class="en">Back to game</span></a>
+  <div class="lang" role="group" aria-label="語言 Language">
+    <button type="button" data-set="both" aria-pressed="true">中英</button>
+    <button type="button" data-set="cn" aria-pressed="false">中文</button>
+    <button type="button" data-set="en" aria-pressed="false">English</button>
+  </div>
+</header>
+
+<main>
+  <section class="street">
+    <h1><span class="cn">九攤小吃，九位英雄</span><span class="en">Nine stalls, nine heroes</span></h1>
+    <p class="lead"><span class="cn">遊戲裡的每一招，都來自真正的食物。點一個招牌，看看是哪一攤。</span><span class="en">Every move in the game comes from real food. Pick a sign to visit its stall.</span></p>
+    <nav class="signs" id="signs" aria-label="小吃攤 Stalls"></nav>
+  </section>
+  <div id="stalls"></div>
+</main>
+
+<footer>
+  <p><span class="cn">標示「傳說」的故事是民間流傳的說法，沒有確定的史料。</span><span class="en">Stories marked “legend” are folk tales without firm historical records.</span></p>
+  <a class="play" href="../"><span class="cn">進入擂台</span><span class="en">Enter the arena</span></a>
+</footer>
+
+<!-- 角色資料與造型直接用遊戲本體的檔案，遊戲改了這裡會一起更新 -->
+<script src="../js/00-abilities.js?v35"></script>
+<script src="../js/01-heroes.js?v35"></script>
+<script src="../js/13-art.js?v35"></script>
+<script src="foods.js?v35"></script>
+<script src="heroes.js?v35"></script>
+</body>
+</html>

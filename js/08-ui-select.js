@@ -59,6 +59,7 @@ function openHeroDetail(id) {
   document.getElementById('hd-en').textContent = h.name;
   document.getElementById('hd-title').textContent = L.tCn + ' · ' + L.tEn;
   document.getElementById('hd-role').textContent = L.rCn + ' ' + h.role;
+  document.getElementById('hd-food').href = 'heroes/#' + id;
   document.getElementById('hd-range').textContent = h.atkRange < 100 ? '近戰 Melee' : (id === 'chicken' ? '穿透波 Pierce' : '遠程 Ranged');
   const mx = { hp: 0, sp: 0, dm: 0 };
   for (const k of HERO_ORDER) { const x = HEROES[k]; mx.hp = Math.max(mx.hp, x.hp); mx.sp = Math.max(mx.sp, x.speed); mx.dm = Math.max(mx.dm, x.atkDmg); }
